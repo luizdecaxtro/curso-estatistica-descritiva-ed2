@@ -74,7 +74,7 @@
   const Store = (function () {
     let ls = null;
     try { const t = "__decastro_t"; localStorage.setItem(t, "1"); localStorage.removeItem(t); ls = localStorage; } catch (e) { ls = null; }
-    const PREF = "DECASTRO_ESTAT:";
+    const PREF = "25ED2ED26:";
     function lerNome() { try { return window.name && window.name.indexOf(PREF) === 0 ? JSON.parse(window.name.slice(PREF.length)) : {}; } catch (e) { return {}; } }
     function gravarNome(o) { try { window.name = PREF + JSON.stringify(o); } catch (e) {} }
     return {
